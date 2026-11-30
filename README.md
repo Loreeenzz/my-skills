@@ -22,16 +22,13 @@ my-skills/
 │   │   ├── SKILL.md
 │   │   └── references/
 │   │       └── coverage.md
-│   ├── prospect-standards-review/
-│   │   └── SKILL.md
-│   └── session-handoff/
+│   └── prospect-standards-review/
 │       └── SKILL.md
 └── README.md
 ```
 
 ## Available Skills
 
-- **`session-handoff`**: Manages session continuity across chats. Generates a structured `HANDOFF.md` before starting a fresh chat, or resumes work instantly without context rot.
 - **`git-commit-message`**: Evaluates git changes and generates clean, concise Conventional Commit messages and bullet summaries (advisory only).
 - **`prospect-standards-implement`**: Implements features and bug fixes against Prospect Analyzer architecture and coding standards (Angular 22 OnPush/Signals, FastAPI, BEM/Tailwind).
 - **`prospect-standards-migrate`**: Fully migrates existing files to complete repository coding standards compliance (includes `references/coverage.md`).
