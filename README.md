@@ -16,6 +16,8 @@ my-skills/
 ├── skills/
 │   ├── git-commit-message/
 │   │   └── SKILL.md
+│   ├── project-bootstrap/
+│   │   └── SKILL.md
 │   ├── prospect-standards-implement/
 │   │   └── SKILL.md
 │   ├── prospect-standards-migrate/
@@ -30,6 +32,7 @@ my-skills/
 ## Available Skills
 
 - **`git-commit-message`**: Evaluates git changes and generates clean, concise Conventional Commit messages and bullet summaries (advisory only).
+- **`project-bootstrap`**: Sets up any new folder with `AGENTS.md`, `DECISIONS.md` and `CLAUDE.md` (working rules plus a decision log). Never overwrites existing files.
 - **`prospect-standards-implement`**: Implements features and bug fixes against Prospect Analyzer architecture and coding standards (Angular 22 OnPush/Signals, FastAPI, BEM/Tailwind).
 - **`prospect-standards-migrate`**: Fully migrates existing files to complete repository coding standards compliance (includes `references/coverage.md`).
 - **`prospect-standards-review`**: Performs read-only code review verifying implementations against standards, accessibility, contracts, and tests.
