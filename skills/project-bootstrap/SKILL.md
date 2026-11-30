@@ -37,6 +37,7 @@ These rules apply to every coding agent working in this folder.
   - Agreed: only things the owner explicitly agreed to.
   - Rejected: options turned down, with a short reason.
   - Open questions: anything suggested but not yet agreed.
+  - Where we stopped: what is done, what is in progress, and the exact next action, so a new session can continue.
   - Next step: the single next thing to do.
 - Never move an item to "Agreed" on your own judgment.
 
@@ -64,6 +65,9 @@ Last updated: <today>
 
 ## Open questions
 - <unknowns and suggestions, e.g. goal, scope, tech>
+
+## Where we stopped
+- (nothing in progress yet)
 
 ## Next step
 - <one concrete next step>
