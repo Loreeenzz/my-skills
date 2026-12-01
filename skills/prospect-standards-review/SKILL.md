@@ -16,8 +16,10 @@ finding.
    `prospect-analyzer-ui/`, and `prospect-analyzer-core/`.
 2. Inspect Git status and the exact diff or user-specified change set. Preserve
    unrelated user work and do not review generated output as source.
-3. Read `AGENTS.md`, `CODE-STANDARD/INDEX.md`, and the complete applicable
-   standards documents before judging a file.
+3. Read `AGENTS.md`, `CODE-STANDARD/INDEX.md`, and the complete standards
+   documents routed for each changed file by
+   `../prospect-standards-implement/references/standards-routing.md` before
+   judging that file. List unrouted documents as not applicable.
 4. Compare the implementation against both the user's requested behavior and
    the standards. Check callers, contracts, companion templates/styles/tests,
    barrels, constants, accessibility, SSR, security, and async race safety.
